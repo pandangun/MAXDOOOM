@@ -1,0 +1,1360 @@
+{
+  "seed": 23291,
+  "candidate_index": 3,
+  "theme": "techbase",
+  "difficulty": 2,
+  "score": 179.32,
+  "metrics": {
+    "rooms": 11,
+    "branches": 2,
+    "secrets": 1,
+    "loops": 1,
+    "locked_edges": 1,
+    "walkable_tiles": 1678,
+    "arena_area": 182,
+    "combat_area": 990,
+    "main_path_length": 8,
+    "main_path_turns": 2,
+    "enemy_count": 39,
+    "pickup_count": 19
+  },
+  "messages": [
+    "candidate_seed=15372",
+    "attempt=1",
+    "Validation passed"
+  ],
+  "config": {
+    "width": 96,
+    "height": 72,
+    "room_count": 10,
+    "candidate_count": 4
+  },
+  "legend": {
+    "#": "wall",
+    ".": "floor",
+    "D": "locked_door",
+    "S": "secret_door",
+    "E": "exit"
+  },
+  "main_path": [
+    "main_0_start",
+    "main_1_combat",
+    "main_2_combat",
+    "main_3_key",
+    "main_4_combat",
+    "main_5_lock",
+    "main_6_arena",
+    "main_7_exit"
+  ],
+  "tiles": [
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################",
+    "######################.........###########.............#########################################",
+    "######################.........###########.............#########################################",
+    "######################.........###########.............############################..........###",
+    "######################........................................#####################..........###",
+    "######################.........................................####################..........###",
+    "######################.........................................####################..........###",
+    "######################.........###########.............#####...####################..........###",
+    "######################.........###########.............#####...####################..........###",
+    "######################.........###########.............#####...####################..........###",
+    "##########################....############.............#####...####################..........###",
+    "###########################...############.............#####...####################..........###",
+    "###########################...############.............#####...####################..........###",
+    "###########################...###############....###########...########################...######",
+    "###########################...###############...############...########################...######",
+    "###########################...###############...############...########################...######",
+    "###########################...###############...############...########################...######",
+    "###########################...###############...############...#######################SSS.######",
+    "###########################...###############...############..............#######............###",
+    "###########################...##########.............#######..............#######............###",
+    "##............#############...##########.............#######..............#######............###",
+    "##............########............######.............#######.................................###",
+    "##............########............######.............#######.................................###",
+    "##............########............######.....................................................###",
+    "##................................#####...................................#######............###",
+    "##........................................................................#######............###",
+    "##...................................................########.............#######............###",
+    "##............########...............................############################............###",
+    "##............########............######.............############################............###",
+    "##............########............####################################################...#######",
+    "##............########............####################################################...#######",
+    "######################################################################################...#######",
+    "######################################################################################...#######",
+    "######################################################################################...#######",
+    "######################################################################################...#######",
+    "######################################################################################...#######",
+    "##########################################..........########..............############...#######",
+    "##########################################..........########..............############...#######",
+    "##########################################..........########..............############...#######",
+    "##########################################..........########..............############...#######",
+    "##########################################..........########..............#########.........####",
+    "##########################################................................#########.........####",
+    "##########################################.....E...........................########.........####",
+    "##########################################........................................D.........####",
+    "##########################################..........########......................D.........####",
+    "##########################################..........########......................D.........####",
+    "##########################################..........########..............#########.........####",
+    "##########################################..........########..............#########.........####",
+    "############################################################..............######################",
+    "################################################################################################",
+    "################################################################################################",
+    "################################################################################################"
+  ],
+  "rooms": [
+    {
+      "id": "main_0_start",
+      "tag": "start",
+      "branch": "main",
+      "rect": {
+        "x": 2,
+        "y": 40,
+        "w": 12,
+        "h": 11
+      },
+      "center": [
+        8,
+        45
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 0,
+        "sector": [
+          0,
+          2
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "main_1_combat",
+      "tag": "combat",
+      "branch": "main",
+      "rect": {
+        "x": 22,
+        "y": 41,
+        "w": 12,
+        "h": 10
+      },
+      "center": [
+        28,
+        46
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 1,
+        "sector": [
+          1,
+          2
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "main_2_combat",
+      "tag": "combat",
+      "branch": "main",
+      "rect": {
+        "x": 40,
+        "y": 39,
+        "w": 13,
+        "h": 10
+      },
+      "center": [
+        46,
+        44
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 2,
+        "sector": [
+          2,
+          2
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "main_3_key",
+      "tag": "key",
+      "branch": "main",
+      "rect": {
+        "x": 61,
+        "y": 38,
+        "w": 13,
+        "h": 9
+      },
+      "center": [
+        67,
+        42
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 3,
+        "sector": [
+          3,
+          2
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "main_4_combat",
+      "tag": "combat",
+      "branch": "main",
+      "rect": {
+        "x": 81,
+        "y": 38,
+        "w": 12,
+        "h": 11
+      },
+      "center": [
+        87,
+        43
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 4,
+        "sector": [
+          4,
+          2
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "main_5_lock",
+      "tag": "lock",
+      "branch": "main",
+      "rect": {
+        "x": 83,
+        "y": 60,
+        "w": 9,
+        "h": 8
+      },
+      "center": [
+        87,
+        64
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 5,
+        "sector": [
+          4,
+          3
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "main_6_arena",
+      "tag": "arena",
+      "branch": "main",
+      "rect": {
+        "x": 60,
+        "y": 56,
+        "w": 14,
+        "h": 13
+      },
+      "center": [
+        67,
+        62
+      ],
+      "height_tag": "high",
+      "metadata": {
+        "main_index": 6,
+        "sector": [
+          3,
+          3
+        ],
+        "height_tag": "high"
+      }
+    },
+    {
+      "id": "main_7_exit",
+      "tag": "exit",
+      "branch": "main",
+      "rect": {
+        "x": 42,
+        "y": 56,
+        "w": 10,
+        "h": 12
+      },
+      "center": [
+        47,
+        62
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "main_index": 7,
+        "sector": [
+          2,
+          3
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "branch_0",
+      "tag": "combat",
+      "branch": "branch",
+      "rect": {
+        "x": 22,
+        "y": 21,
+        "w": 9,
+        "h": 9
+      },
+      "center": [
+        26,
+        25
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "branch_index": 0,
+        "anchor_main_index": 1,
+        "sector": [
+          1,
+          1
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "branch_1",
+      "tag": "combat",
+      "branch": "branch",
+      "rect": {
+        "x": 42,
+        "y": 21,
+        "w": 13,
+        "h": 12
+      },
+      "center": [
+        48,
+        27
+      ],
+      "height_tag": "mid",
+      "metadata": {
+        "branch_index": 1,
+        "anchor_main_index": 2,
+        "sector": [
+          2,
+          1
+        ],
+        "height_tag": "mid"
+      }
+    },
+    {
+      "id": "secret_0",
+      "tag": "secret",
+      "branch": "secret",
+      "rect": {
+        "x": 83,
+        "y": 23,
+        "w": 10,
+        "h": 10
+      },
+      "center": [
+        88,
+        28
+      ],
+      "height_tag": "low",
+      "metadata": {
+        "reward_bias": "weapon_or_armor",
+        "sector": [
+          4,
+          1
+        ],
+        "height_tag": "low"
+      }
+    }
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": "main_0_start",
+        "tag": "start",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 0
+        }
+      },
+      {
+        "id": "main_1_combat",
+        "tag": "combat",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 1
+        }
+      },
+      {
+        "id": "main_2_combat",
+        "tag": "combat",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 2
+        }
+      },
+      {
+        "id": "main_3_key",
+        "tag": "key",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 3
+        }
+      },
+      {
+        "id": "main_4_combat",
+        "tag": "combat",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 4
+        }
+      },
+      {
+        "id": "main_5_lock",
+        "tag": "lock",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 5
+        }
+      },
+      {
+        "id": "main_6_arena",
+        "tag": "arena",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "high",
+        "metadata": {
+          "main_index": 6
+        }
+      },
+      {
+        "id": "main_7_exit",
+        "tag": "exit",
+        "branch": "main",
+        "anchor_id": null,
+        "height_tag": "mid",
+        "metadata": {
+          "main_index": 7
+        }
+      },
+      {
+        "id": "branch_0",
+        "tag": "combat",
+        "branch": "branch",
+        "anchor_id": "main_1_combat",
+        "height_tag": "mid",
+        "metadata": {
+          "branch_index": 0,
+          "anchor_main_index": 1
+        }
+      },
+      {
+        "id": "branch_1",
+        "tag": "combat",
+        "branch": "branch",
+        "anchor_id": "main_2_combat",
+        "height_tag": "mid",
+        "metadata": {
+          "branch_index": 1,
+          "anchor_main_index": 2
+        }
+      },
+      {
+        "id": "secret_0",
+        "tag": "secret",
+        "branch": "secret",
+        "anchor_id": "main_4_combat",
+        "height_tag": "low",
+        "metadata": {
+          "reward_bias": "weapon_or_armor"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "a": "main_0_start",
+        "b": "main_1_combat",
+        "kind": "progression",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_1_combat",
+        "b": "main_2_combat",
+        "kind": "progression",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_2_combat",
+        "b": "main_3_key",
+        "kind": "progression",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_3_key",
+        "b": "main_4_combat",
+        "kind": "progression",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_4_combat",
+        "b": "main_5_lock",
+        "kind": "progression",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_5_lock",
+        "b": "main_6_arena",
+        "kind": "progression",
+        "locked": true,
+        "secret": false,
+        "requires": "red_key",
+        "metadata": {}
+      },
+      {
+        "a": "main_6_arena",
+        "b": "main_7_exit",
+        "kind": "progression",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_1_combat",
+        "b": "branch_0",
+        "kind": "branch",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_2_combat",
+        "b": "branch_1",
+        "kind": "branch",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "branch_0",
+        "b": "main_3_key",
+        "kind": "loop",
+        "locked": false,
+        "secret": false,
+        "requires": null,
+        "metadata": {}
+      },
+      {
+        "a": "main_4_combat",
+        "b": "secret_0",
+        "kind": "secret",
+        "locked": false,
+        "secret": true,
+        "requires": null,
+        "metadata": {}
+      }
+    ]
+  },
+  "doors": [
+    {
+      "x": 82,
+      "y": 64,
+      "kind": "locked",
+      "room_a": "main_5_lock",
+      "room_b": "main_6_arena",
+      "requires": "red_key",
+      "metadata": {
+        "edge_kind": "progression"
+      }
+    },
+    {
+      "x": 87,
+      "y": 37,
+      "kind": "secret",
+      "room_a": "main_4_combat",
+      "room_b": "secret_0",
+      "requires": null,
+      "metadata": {
+        "edge_kind": "secret"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "kind": "ammo_bullets",
+      "x": 8,
+      "y": 44,
+      "room_id": "main_0_start",
+      "tags": [
+        "pickup",
+        "start"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "medkit",
+      "x": 7,
+      "y": 47,
+      "room_id": "main_0_start",
+      "tags": [
+        "pickup",
+        "start"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "trooper",
+      "x": 30,
+      "y": 44,
+      "room_id": "main_1_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 1
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 26,
+      "y": 44,
+      "room_id": "main_1_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 1
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 25,
+      "y": 47,
+      "room_id": "main_1_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 1
+      }
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 29,
+      "y": 43,
+      "room_id": "main_1_combat",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "imp",
+      "x": 43,
+      "y": 42,
+      "room_id": "main_2_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 2
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 49,
+      "y": 43,
+      "room_id": "main_2_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 2
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 46,
+      "y": 44,
+      "room_id": "main_2_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 2
+      }
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 47,
+      "y": 42,
+      "room_id": "main_2_combat",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "red_key",
+      "x": 67,
+      "y": 42,
+      "room_id": "main_3_key",
+      "tags": [
+        "objective"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "imp",
+      "x": 64,
+      "y": 43,
+      "room_id": "main_3_key",
+      "tags": [
+        "enemy",
+        "key"
+      ],
+      "metadata": {
+        "stage": 3
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 70,
+      "y": 41,
+      "room_id": "main_3_key",
+      "tags": [
+        "enemy",
+        "key"
+      ],
+      "metadata": {
+        "stage": 3
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 67,
+      "y": 42,
+      "room_id": "main_3_key",
+      "tags": [
+        "enemy",
+        "key"
+      ],
+      "metadata": {
+        "stage": 3
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 67,
+      "y": 42,
+      "room_id": "main_3_key",
+      "tags": [
+        "enemy",
+        "key"
+      ],
+      "metadata": {
+        "stage": 3
+      }
+    },
+    {
+      "kind": "armor",
+      "x": 69,
+      "y": 44,
+      "room_id": "main_3_key",
+      "tags": [
+        "pickup",
+        "key"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "lich",
+      "x": 89,
+      "y": 45,
+      "room_id": "main_4_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 4
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 84,
+      "y": 42,
+      "room_id": "main_4_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 4
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 85,
+      "y": 45,
+      "room_id": "main_4_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 4
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 89,
+      "y": 41,
+      "room_id": "main_4_combat",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 4
+      }
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 85,
+      "y": 46,
+      "room_id": "main_4_combat",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "trooper",
+      "x": 87,
+      "y": 64,
+      "room_id": "main_5_lock",
+      "tags": [
+        "enemy",
+        "lock"
+      ],
+      "metadata": {
+        "stage": 5
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 87,
+      "y": 64,
+      "room_id": "main_5_lock",
+      "tags": [
+        "enemy",
+        "lock"
+      ],
+      "metadata": {
+        "stage": 5
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 87,
+      "y": 64,
+      "room_id": "main_5_lock",
+      "tags": [
+        "enemy",
+        "lock"
+      ],
+      "metadata": {
+        "stage": 5
+      }
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 88,
+      "y": 64,
+      "room_id": "main_5_lock",
+      "tags": [
+        "pickup",
+        "lock"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "lich",
+      "x": 63,
+      "y": 59,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 69,
+      "y": 65,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 69,
+      "y": 59,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 63,
+      "y": 65,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "spider",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "spider",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "spider",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 67,
+      "y": 62,
+      "room_id": "main_6_arena",
+      "tags": [
+        "enemy",
+        "arena"
+      ],
+      "metadata": {
+        "stage": 6
+      }
+    },
+    {
+      "kind": "ammo_shells",
+      "x": 62,
+      "y": 58,
+      "room_id": "main_6_arena",
+      "tags": [
+        "pickup",
+        "arena"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "medkit",
+      "x": 65,
+      "y": 65,
+      "room_id": "main_6_arena",
+      "tags": [
+        "pickup",
+        "arena"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "trooper",
+      "x": 45,
+      "y": 64,
+      "room_id": "main_7_exit",
+      "tags": [
+        "enemy",
+        "exit"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 26,
+      "y": 25,
+      "room_id": "branch_0",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 26,
+      "y": 25,
+      "room_id": "branch_0",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 26,
+      "y": 25,
+      "room_id": "branch_0",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 25,
+      "y": 24,
+      "room_id": "branch_0",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "trooper",
+      "x": 49,
+      "y": 24,
+      "room_id": "branch_1",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 46,
+      "y": 25,
+      "room_id": "branch_1",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "trooper",
+      "x": 46,
+      "y": 29,
+      "room_id": "branch_1",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "imp",
+      "x": 51,
+      "y": 29,
+      "room_id": "branch_1",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 48,
+      "y": 27,
+      "room_id": "branch_1",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "lich",
+      "x": 48,
+      "y": 27,
+      "room_id": "branch_1",
+      "tags": [
+        "enemy",
+        "combat"
+      ],
+      "metadata": {
+        "stage": 7
+      }
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 52,
+      "y": 25,
+      "room_id": "branch_1",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "weapon_shotgun",
+      "x": 87,
+      "y": 25,
+      "room_id": "secret_0",
+      "tags": [
+        "pickup",
+        "secret"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "ammo_shells",
+      "x": 85,
+      "y": 27,
+      "room_id": "secret_0",
+      "tags": [
+        "pickup",
+        "secret"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "medkit",
+      "x": 88,
+      "y": 28,
+      "room_id": "secret_0",
+      "tags": [
+        "pickup",
+        "secret"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "ammo_bullets",
+      "x": 45,
+      "y": 42,
+      "room_id": "main_2_combat",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "ammo_shells",
+      "x": 85,
+      "y": 46,
+      "room_id": "main_4_combat",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "medkit",
+      "x": 90,
+      "y": 44,
+      "room_id": "main_4_combat",
+      "tags": [
+        "pickup",
+        "combat"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "ammo_shells",
+      "x": 89,
+      "y": 64,
+      "room_id": "main_5_lock",
+      "tags": [
+        "pickup",
+        "lock"
+      ],
+      "metadata": {}
+    },
+    {
+      "kind": "medkit",
+      "x": 87,
+      "y": 62,
+      "room_id": "main_5_lock",
+      "tags": [
+        "pickup",
+        "lock"
+      ],
+      "metadata": {}
+    }
+  ]
+}

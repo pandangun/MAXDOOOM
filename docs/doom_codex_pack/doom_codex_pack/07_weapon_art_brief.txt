@@ -1,0 +1,35 @@
+WEAPON ART BRIEF
+
+Общее:
+- Стиль: 90s FPS / Doom-like / chunky pixel art
+- Никаких гладких low-detail прямоугольников
+- Силуэт оружия должен читаться мгновенно
+- Оружие сидит в нижней части экрана
+- Важны: объём, тень, контраст, форма ствола, масса
+
+PISTOL
+- Canvas: 320x180 transparent PNG
+- Weapon occupies about 50-58% width
+- Slight right-hand offset
+- Frames: idle, fire_1, fire_2, switch_in, switch_out
+- Palette: dark steel, warm highlights, tiny muzzle flash accent
+
+SHOTGUN
+- Canvas: 420x220 transparent PNG
+- Weapon occupies about 72-80% width
+- Centered
+- Frames: idle, fire_1, fire_2, pump_1, pump_2, switch_in, switch_out
+- Palette: dark metal, muted brown/olive pump, aggressive front silhouette
+
+PLASMA
+- Canvas: 420x240 transparent PNG
+- Weapon occupies about 65-72% width
+- Slightly centered-right
+- Frames: idle_0..3, fire_0..3, switch_in, switch_out, optional glow mask
+- Palette: dark chassis + blue/cyan emissive core
+
+MUGSHOT FACE
+- Canvas per frame: 96x96 or 128x128 transparent PNG
+- Frames: idle, blink, pain_light, pain_heavy, critical, dead
+- Readable at very small size
+- Long brown hair, female face, confident grim tone

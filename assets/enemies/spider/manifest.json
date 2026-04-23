@@ -1,0 +1,26 @@
+{
+  "enemy": "spider",
+  "files": [
+    "spider_idle.png",
+    "spider_alert.png",
+    "spider_walk_1.png",
+    "spider_walk_2.png",
+    "spider_walk_3.png",
+    "spider_attack.png",
+    "spider_hit.png",
+    "spider_dead.png"
+  ],
+  "compatibility_files": [
+    "spider_idle_01.png",
+    "spider_idle_02.png",
+    "spider_walk_01.png",
+    "spider_walk_02.png",
+    "spider_walk_03.png"
+  ],
+  "format": "PNG RGBA",
+  "canvas": [
+    640,
+    384
+  ],
+  "notes": "Transparent drop-in spider pack with enhanced idle/alert/attack/hit/dead frames and 3 added walk frames."
+}

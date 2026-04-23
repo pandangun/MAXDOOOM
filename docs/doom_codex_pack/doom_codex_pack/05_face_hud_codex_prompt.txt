@@ -1,0 +1,41 @@
+Нужно добавить в HUD лицо главной героини в стиле классического Doom mugshot, но на основе фото девушки.
+
+Контекст проекта:
+- Python/Pygame/OpenGL Doom-like
+- по дереву есть src/hud.py
+- нужно аккуратно встроить лицо в текущий HUD без разрушения остального интерфейса
+
+Что нужно сделать:
+1. Добавить секцию mugshot / player face в HUD.
+2. Ожидаемые ассеты:
+   - assets/ui/player_face/face_idle.png
+   - assets/ui/player_face/face_blink.png
+   - assets/ui/player_face/face_pain_light.png
+   - assets/ui/player_face/face_pain_heavy.png
+   - assets/ui/player_face/face_critical.png
+   - assets/ui/player_face/face_dead.png
+3. Логика состояний:
+   - idle: когда всё спокойно
+   - blink: редкий случайный блинк
+   - pain_light: недавний урон
+   - pain_heavy: сильный урон
+   - critical: мало hp
+   - dead: hp <= 0
+4. Состояния должны переключаться по реальному HP/получению урона, но без сложной overengineering-системы.
+5. Если файлов нет — HUD не падает, mugshot просто не рисуется.
+6. Разместить mugshot так, чтобы он ощущался как homage Doom, но не ломал текущий минималистичный HUD.
+
+Визуальная цель лица:
+- женщина-протагонист
+- pixel-art Doom mugshot vibe
+- длинные волосы
+- спокойный уверенный взгляд
+- без анимешности
+- без кислотной мультяшности
+- мрачновато, но стильно
+
+В ответе дай:
+- изменённые файлы
+- где настраивается размер и позиция mugshot
+- как работает переключение состояний
+- какие PNG положить в assets/ui/player_face/

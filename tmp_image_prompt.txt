@@ -1,0 +1,11 @@
+﻿Use case: stylized-concept
+Asset type: game main menu background (800x600)
+Primary request: a Doom-inspired hellish sci-fi corridor with brutal industrial walls, red smoky sky visible through broken ceiling, glowing lava reflections, ominous portal in the distance, dramatic perspective, no characters
+Style/medium: retro 90s shooter matte painting, gritty, grainy texture, pixel-friendly but not pixel art
+Composition/framing: wide 4:3 frame, strong center perspective, clear negative space at center-top for logo
+Lighting/mood: dark, menacing, high-contrast rim light, fiery glow from below
+Color palette: deep reds, burnt oranges, dark browns, sooty blacks
+Materials/textures: metal plates, cracked concrete, rust, grime, glowing embers
+Text (verbatim): ""
+Constraints: no text, no logos, no watermark, no UI elements
+Avoid: modern clean sci-fi, bright cheerful colors

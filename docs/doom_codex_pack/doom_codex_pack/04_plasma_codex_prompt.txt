@@ -1,0 +1,43 @@
+Нужно внедрить третье оружие: ПЛАЗМОМЁТ.
+
+Контекст: Doom-like проект на Python/Pygame/OpenGL.
+
+Задача:
+1. Добавить plasma weapon как более sci-fi, чем пистолет и дробовик, но всё ещё в ретро-Doom эстетике.
+2. Ожидаемые ассеты:
+   - assets/weapons/plasma/plasma_idle_0.png
+   - assets/weapons/plasma/plasma_idle_1.png
+   - assets/weapons/plasma/plasma_idle_2.png
+   - assets/weapons/plasma/plasma_idle_3.png
+   - assets/weapons/plasma/plasma_fire_0.png
+   - assets/weapons/plasma/plasma_fire_1.png
+   - assets/weapons/plasma/plasma_fire_2.png
+   - assets/weapons/plasma/plasma_fire_3.png
+   - assets/weapons/plasma/plasma_switch_in.png
+   - assets/weapons/plasma/plasma_switch_out.png
+   - assets/weapons/plasma/plasma_glow_mask.png (опционально)
+3. Плазмомёт должен иметь:
+   - мягкую циклическую idle-анимацию свечения
+   - энергоядро / катушки / светящийся канал
+   - при выстреле более яркий fire state
+   - более низкий recoil, чем у дробовика, но заметный energy kick
+4. Если в проекте уже есть emissive/bloom функции в renderer_gl.py — аккуратно используй их для glow overlay, но без сильного удушающего fullscreen wash.
+5. Сохрани производительность: никакой тяжёлой пост-обработки ради одного оружия.
+
+Визуальная цель:
+- chunky retro sci-fi
+- тёмный корпус
+- голубой/бирюзовый/электрический синий glow
+- форма читается даже в тени
+- оружие выглядит как артефакт из 90-х, а не как bland sci-fi rectangle
+
+Проверь:
+- idle glow живой, но не мигает как ёлка
+- fire animation заметно мощнее idle
+- plasma не перекрывает HUD
+- переключение на него и обратно не ломает state machine
+
+В ответе дай:
+- изменённые файлы
+- где регулируется glow speed / fire speed / scale
+- список PNG для папки plasma

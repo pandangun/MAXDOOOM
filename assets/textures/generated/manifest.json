@@ -1,0 +1,1413 @@
+{
+  "seed": 240423,
+  "variants_per_texture": 3,
+  "source_count": 9,
+  "generated_count": 48,
+  "categories": [
+    "walls",
+    "floors",
+    "ceilings",
+    "doors"
+  ],
+  "themes": [
+    "techbase",
+    "industrial",
+    "hell",
+    "sewer",
+    "lab"
+  ],
+  "records": [
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_01_techbase_000.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "edge_darkened",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "edge_darkened",
+        "brightness": 1.00524,
+        "contrast": 1.13716,
+        "saturation": 0.97572,
+        "hue_shift": -1.52241,
+        "grime_strength": 0.08323,
+        "scratch_strength": 0.09352,
+        "edge_darkening": 0.10453,
+        "noise_strength": 0.06688,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "e29bce504769"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_01_techbase_001.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "mixed",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "mixed",
+        "brightness": 0.97457,
+        "contrast": 1.07163,
+        "saturation": 0.93425,
+        "hue_shift": 5.19087,
+        "grime_strength": 0.16134,
+        "scratch_strength": 0.16592,
+        "edge_darkening": 0.08949,
+        "noise_strength": 0.05288,
+        "enable_grime": true,
+        "enable_cracks": true,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": true,
+        "variant_number": 1
+      },
+      "hash": "a1b5bfd761f1"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_01_techbase_002.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "emissive",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 1.07301,
+        "contrast": 1.16894,
+        "saturation": 1.03827,
+        "hue_shift": 4.51949,
+        "grime_strength": 0.13465,
+        "scratch_strength": 0.15455,
+        "edge_darkening": 0.13961,
+        "noise_strength": 0.06248,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": true,
+        "variant_number": 2
+      },
+      "hash": "e7a0b7d5c1d2"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/industrial/wall_01_industrial_003.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "noise",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "noise",
+        "brightness": 0.9711,
+        "contrast": 1.19132,
+        "saturation": 1.09687,
+        "hue_shift": 2.54594,
+        "grime_strength": 0.29195,
+        "scratch_strength": 0.12082,
+        "edge_darkening": 0.15657,
+        "noise_strength": 0.03751,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "25feb47d7616"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/industrial/wall_01_industrial_004.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "base_shift",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 0.90429,
+        "contrast": 1.02509,
+        "saturation": 0.97365,
+        "hue_shift": -0.6965,
+        "grime_strength": 0.28261,
+        "scratch_strength": 0.17295,
+        "edge_darkening": 0.18108,
+        "noise_strength": 0.05913,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": true,
+        "variant_number": 2
+      },
+      "hash": "33ddf3f11fb4"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/hell/wall_01_hell_005.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "cracks",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "cracks",
+        "brightness": 0.8648,
+        "contrast": 1.17657,
+        "saturation": 1.1979,
+        "hue_shift": 4.97625,
+        "grime_strength": 0.26085,
+        "scratch_strength": 0.25378,
+        "edge_darkening": 0.27193,
+        "noise_strength": 0.05931,
+        "enable_grime": false,
+        "enable_cracks": true,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "8a0258b33ea2"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/sewer/wall_01_sewer_006.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "sewer"
+      ],
+      "variant_type": "edge_darkened",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "edge_darkened",
+        "brightness": 0.86534,
+        "contrast": 1.13556,
+        "saturation": 1.11038,
+        "hue_shift": 7.74946,
+        "grime_strength": 0.30316,
+        "scratch_strength": 0.15529,
+        "edge_darkening": 0.15315,
+        "noise_strength": 0.05785,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "2764910ff181"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/sewer/wall_01_sewer_007.png",
+      "source_path": "assets/textures/base/walls/wall_01.png",
+      "source_name": "wall_01",
+      "category": "walls",
+      "theme_tags": [
+        "sewer"
+      ],
+      "variant_type": "mixed",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "mixed",
+        "brightness": 0.91181,
+        "contrast": 1.04187,
+        "saturation": 0.97761,
+        "hue_shift": -9.51964,
+        "grime_strength": 0.23954,
+        "scratch_strength": 0.11372,
+        "edge_darkening": 0.2037,
+        "noise_strength": 0.07074,
+        "enable_grime": true,
+        "enable_cracks": true,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 2
+      },
+      "hash": "701e338f1aea"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_02_techbase_000.png",
+      "source_path": "assets/textures/base/walls/wall_02.png",
+      "source_name": "wall_02",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "edge_darkened",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "edge_darkened",
+        "brightness": 1.07284,
+        "contrast": 0.98734,
+        "saturation": 1.02648,
+        "hue_shift": 4.16944,
+        "grime_strength": 0.05284,
+        "scratch_strength": 0.08641,
+        "edge_darkening": 0.08446,
+        "noise_strength": 0.05817,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "9adaf5a0ac49"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_02_techbase_001.png",
+      "source_path": "assets/textures/base/walls/wall_02.png",
+      "source_name": "wall_02",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "grime",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "grime",
+        "brightness": 0.95327,
+        "contrast": 1.06243,
+        "saturation": 0.92596,
+        "hue_shift": 5.65313,
+        "grime_strength": 0.16774,
+        "scratch_strength": 0.09873,
+        "edge_darkening": 0.13646,
+        "noise_strength": 0.05521,
+        "enable_grime": true,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "6248576bb7ac"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/industrial/wall_02_industrial_002.png",
+      "source_path": "assets/textures/base/walls/wall_02.png",
+      "source_name": "wall_02",
+      "category": "walls",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "noise",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "noise",
+        "brightness": 1.002,
+        "contrast": 1.09032,
+        "saturation": 1.08243,
+        "hue_shift": -6.61105,
+        "grime_strength": 0.18373,
+        "scratch_strength": 0.16588,
+        "edge_darkening": 0.20272,
+        "noise_strength": 0.05988,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "60ebfef080e2"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/industrial/wall_02_industrial_003.png",
+      "source_path": "assets/textures/base/walls/wall_02.png",
+      "source_name": "wall_02",
+      "category": "walls",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "cracks",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "cracks",
+        "brightness": 0.91168,
+        "contrast": 1.09078,
+        "saturation": 0.94545,
+        "hue_shift": -6.83603,
+        "grime_strength": 0.18033,
+        "scratch_strength": 0.12051,
+        "edge_darkening": 0.21191,
+        "noise_strength": 0.03161,
+        "enable_grime": false,
+        "enable_cracks": true,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 2
+      },
+      "hash": "a90d8e2522ef"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/hell/wall_02_hell_004.png",
+      "source_path": "assets/textures/base/walls/wall_02.png",
+      "source_name": "wall_02",
+      "category": "walls",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.91923,
+        "contrast": 1.18204,
+        "saturation": 1.03215,
+        "hue_shift": 8.63315,
+        "grime_strength": 0.1779,
+        "scratch_strength": 0.19116,
+        "edge_darkening": 0.24392,
+        "noise_strength": 0.07666,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "d20f948bffa5"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/hell/wall_02_hell_005.png",
+      "source_path": "assets/textures/base/walls/wall_02.png",
+      "source_name": "wall_02",
+      "category": "walls",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "mixed",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "mixed",
+        "brightness": 0.86614,
+        "contrast": 1.09131,
+        "saturation": 1.11988,
+        "hue_shift": -11.9613,
+        "grime_strength": 0.25335,
+        "scratch_strength": 0.22214,
+        "edge_darkening": 0.1946,
+        "noise_strength": 0.07779,
+        "enable_grime": true,
+        "enable_cracks": true,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": true,
+        "variant_number": 2
+      },
+      "hash": "de22e589f59b"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_03_techbase_000.png",
+      "source_path": "assets/textures/base/walls/wall_03.png",
+      "source_name": "wall_03",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "noise",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "noise",
+        "brightness": 0.99239,
+        "contrast": 1.05922,
+        "saturation": 0.93139,
+        "hue_shift": -3.45826,
+        "grime_strength": 0.1576,
+        "scratch_strength": 0.17725,
+        "edge_darkening": 0.08774,
+        "noise_strength": 0.03423,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "8b2e6de77226"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/techbase/wall_03_techbase_001.png",
+      "source_path": "assets/textures/base/walls/wall_03.png",
+      "source_name": "wall_03",
+      "category": "walls",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "mixed",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "mixed",
+        "brightness": 0.95236,
+        "contrast": 1.05427,
+        "saturation": 0.92651,
+        "hue_shift": -4.29828,
+        "grime_strength": 0.1692,
+        "scratch_strength": 0.11367,
+        "edge_darkening": 0.11734,
+        "noise_strength": 0.04228,
+        "enable_grime": true,
+        "enable_cracks": true,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": true,
+        "variant_number": 1
+      },
+      "hash": "eeecc68eff91"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/industrial/wall_03_industrial_002.png",
+      "source_path": "assets/textures/base/walls/wall_03.png",
+      "source_name": "wall_03",
+      "category": "walls",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.99935,
+        "contrast": 1.18923,
+        "saturation": 0.94856,
+        "hue_shift": 3.6513,
+        "grime_strength": 0.28427,
+        "scratch_strength": 0.15619,
+        "edge_darkening": 0.14354,
+        "noise_strength": 0.03809,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "3d3cb29f03b1"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/hell/wall_03_hell_003.png",
+      "source_path": "assets/textures/base/walls/wall_03.png",
+      "source_name": "wall_03",
+      "category": "walls",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "noise",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "noise",
+        "brightness": 0.9353,
+        "contrast": 1.0732,
+        "saturation": 1.00396,
+        "hue_shift": 9.42088,
+        "grime_strength": 0.24005,
+        "scratch_strength": 0.22621,
+        "edge_darkening": 0.18977,
+        "noise_strength": 0.04355,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "89ec4bae13dc"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/hell/wall_03_hell_004.png",
+      "source_path": "assets/textures/base/walls/wall_03.png",
+      "source_name": "wall_03",
+      "category": "walls",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "grime",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "grime",
+        "brightness": 0.834,
+        "contrast": 1.14036,
+        "saturation": 0.99898,
+        "hue_shift": 2.01477,
+        "grime_strength": 0.29552,
+        "scratch_strength": 0.2078,
+        "edge_darkening": 0.20039,
+        "noise_strength": 0.05914,
+        "enable_grime": true,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "baa6bb7ebe0f"
+    },
+    {
+      "generated_path": "assets/textures/generated/walls/sewer/wall_03_sewer_005.png",
+      "source_path": "assets/textures/base/walls/wall_03.png",
+      "source_name": "wall_03",
+      "category": "walls",
+      "theme_tags": [
+        "sewer"
+      ],
+      "variant_type": "cracks",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "cracks",
+        "brightness": 0.89612,
+        "contrast": 1.02227,
+        "saturation": 0.98551,
+        "hue_shift": -9.75563,
+        "grime_strength": 0.27767,
+        "scratch_strength": 0.13224,
+        "edge_darkening": 0.20161,
+        "noise_strength": 0.08295,
+        "enable_grime": false,
+        "enable_cracks": true,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "a35ff0fec646"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/techbase/floor_01_techbase_000.png",
+      "source_path": "assets/textures/base/floors/floor_01.png",
+      "source_name": "floor_01",
+      "category": "floors",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.98512,
+        "contrast": 0.96166,
+        "saturation": 1.05317,
+        "hue_shift": -5.55307,
+        "grime_strength": 0.10409,
+        "scratch_strength": 0.17654,
+        "edge_darkening": 0.1478,
+        "noise_strength": 0.05606,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "c1923bef6f2e"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/industrial/floor_01_industrial_001.png",
+      "source_path": "assets/textures/base/floors/floor_01.png",
+      "source_name": "floor_01",
+      "category": "floors",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "noise",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "noise",
+        "brightness": 0.9615,
+        "contrast": 1.07824,
+        "saturation": 0.96772,
+        "hue_shift": 0.62439,
+        "grime_strength": 0.16735,
+        "scratch_strength": 0.23265,
+        "edge_darkening": 0.15963,
+        "noise_strength": 0.0456,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "1d16772adcc4"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/hell/floor_01_hell_002.png",
+      "source_path": "assets/textures/base/floors/floor_01.png",
+      "source_name": "floor_01",
+      "category": "floors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "mixed",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "mixed",
+        "brightness": 0.83838,
+        "contrast": 1.14915,
+        "saturation": 1.07767,
+        "hue_shift": -9.69199,
+        "grime_strength": 0.33012,
+        "scratch_strength": 0.21079,
+        "edge_darkening": 0.19898,
+        "noise_strength": 0.03752,
+        "enable_grime": true,
+        "enable_cracks": true,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "1ef5c42f669d"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/hell/floor_01_hell_003.png",
+      "source_path": "assets/textures/base/floors/floor_01.png",
+      "source_name": "floor_01",
+      "category": "floors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "base_shift",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 0.89013,
+        "contrast": 1.09096,
+        "saturation": 1.15136,
+        "hue_shift": 11.20694,
+        "grime_strength": 0.31154,
+        "scratch_strength": 0.14748,
+        "edge_darkening": 0.18795,
+        "noise_strength": 0.07274,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "7b59cdaa13a6"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/techbase/floor_02_techbase_000.png",
+      "source_path": "assets/textures/base/floors/floor_02.png",
+      "source_name": "floor_02",
+      "category": "floors",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "grime",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "grime",
+        "brightness": 1.01329,
+        "contrast": 0.95856,
+        "saturation": 0.94301,
+        "hue_shift": 2.04012,
+        "grime_strength": 0.10665,
+        "scratch_strength": 0.08382,
+        "edge_darkening": 0.0961,
+        "noise_strength": 0.03146,
+        "enable_grime": true,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "8d1192da87a7"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/industrial/floor_02_industrial_001.png",
+      "source_path": "assets/textures/base/floors/floor_02.png",
+      "source_name": "floor_02",
+      "category": "floors",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.97933,
+        "contrast": 1.0249,
+        "saturation": 0.90739,
+        "hue_shift": -2.82392,
+        "grime_strength": 0.22443,
+        "scratch_strength": 0.12234,
+        "edge_darkening": 0.13838,
+        "noise_strength": 0.05982,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "4cab73ab2471"
+    },
+    {
+      "generated_path": "assets/textures/generated/floors/hell/floor_02_hell_002.png",
+      "source_path": "assets/textures/base/floors/floor_02.png",
+      "source_name": "floor_02",
+      "category": "floors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "edge_darkened",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "edge_darkened",
+        "brightness": 0.92838,
+        "contrast": 1.22653,
+        "saturation": 1.02724,
+        "hue_shift": -1.77454,
+        "grime_strength": 0.30393,
+        "scratch_strength": 0.19074,
+        "edge_darkening": 0.22407,
+        "noise_strength": 0.05979,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "8ca4e5161868"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/techbase/ceiling_01_techbase_000.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_01.png",
+      "source_name": "ceiling_01",
+      "category": "ceilings",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "base_shift",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 1.01449,
+        "contrast": 0.96738,
+        "saturation": 1.03019,
+        "hue_shift": -3.35285,
+        "grime_strength": 0.07458,
+        "scratch_strength": 0.14592,
+        "edge_darkening": 0.08541,
+        "noise_strength": 0.03513,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "c54a932382d3"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/industrial/ceiling_01_industrial_001.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_01.png",
+      "source_name": "ceiling_01",
+      "category": "ceilings",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "base_shift",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 0.9198,
+        "contrast": 1.02402,
+        "saturation": 1.03814,
+        "hue_shift": -6.52249,
+        "grime_strength": 0.1777,
+        "scratch_strength": 0.25743,
+        "edge_darkening": 0.13822,
+        "noise_strength": 0.05011,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "7524792dd6f9"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/hell/ceiling_01_hell_002.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_01.png",
+      "source_name": "ceiling_01",
+      "category": "ceilings",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.84941,
+        "contrast": 1.09838,
+        "saturation": 1.09756,
+        "hue_shift": -2.03916,
+        "grime_strength": 0.18182,
+        "scratch_strength": 0.14744,
+        "edge_darkening": 0.20188,
+        "noise_strength": 0.05801,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "980b9d49458a"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/sewer/ceiling_01_sewer_003.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_01.png",
+      "source_name": "ceiling_01",
+      "category": "ceilings",
+      "theme_tags": [
+        "sewer"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.83732,
+        "contrast": 1.05403,
+        "saturation": 1.04296,
+        "hue_shift": 8.45986,
+        "grime_strength": 0.29629,
+        "scratch_strength": 0.08411,
+        "edge_darkening": 0.20107,
+        "noise_strength": 0.06189,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "9e339e2e64c4"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/lab/ceiling_01_lab_004.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_01.png",
+      "source_name": "ceiling_01",
+      "category": "ceilings",
+      "theme_tags": [
+        "lab"
+      ],
+      "variant_type": "mixed",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "mixed",
+        "brightness": 0.98613,
+        "contrast": 0.98253,
+        "saturation": 0.90298,
+        "hue_shift": 1.41576,
+        "grime_strength": 0.09253,
+        "scratch_strength": 0.13315,
+        "edge_darkening": 0.13823,
+        "noise_strength": 0.04438,
+        "enable_grime": true,
+        "enable_cracks": true,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "fd111142596f"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/techbase/ceiling_02_techbase_000.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_02.png",
+      "source_name": "ceiling_02",
+      "category": "ceilings",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "edge_darkened",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "edge_darkened",
+        "brightness": 0.95658,
+        "contrast": 1.077,
+        "saturation": 0.93812,
+        "hue_shift": -3.81591,
+        "grime_strength": 0.07285,
+        "scratch_strength": 0.15916,
+        "edge_darkening": 0.11674,
+        "noise_strength": 0.05663,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "6d20260296c0"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/techbase/ceiling_02_techbase_001.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_02.png",
+      "source_name": "ceiling_02",
+      "category": "ceilings",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "base_shift",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 1.04365,
+        "contrast": 0.98096,
+        "saturation": 1.00103,
+        "hue_shift": 3.62169,
+        "grime_strength": 0.09983,
+        "scratch_strength": 0.13304,
+        "edge_darkening": 0.10902,
+        "noise_strength": 0.06086,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "04ef6bf72b68"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/industrial/ceiling_02_industrial_002.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_02.png",
+      "source_name": "ceiling_02",
+      "category": "ceilings",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "base_shift",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 0.99692,
+        "contrast": 1.08657,
+        "saturation": 0.93234,
+        "hue_shift": 3.69138,
+        "grime_strength": 0.19928,
+        "scratch_strength": 0.1287,
+        "edge_darkening": 0.13427,
+        "noise_strength": 0.03514,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "6c013f0491a0"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/hell/ceiling_02_hell_003.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_02.png",
+      "source_name": "ceiling_02",
+      "category": "ceilings",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "cracks",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "cracks",
+        "brightness": 0.83255,
+        "contrast": 1.12911,
+        "saturation": 1.16973,
+        "hue_shift": 8.44871,
+        "grime_strength": 0.17936,
+        "scratch_strength": 0.15296,
+        "edge_darkening": 0.24775,
+        "noise_strength": 0.0761,
+        "enable_grime": false,
+        "enable_cracks": true,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "ebc2e962a418"
+    },
+    {
+      "generated_path": "assets/textures/generated/ceilings/hell/ceiling_02_hell_004.png",
+      "source_path": "assets/textures/base/ceilings/ceiling_02.png",
+      "source_name": "ceiling_02",
+      "category": "ceilings",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.93466,
+        "contrast": 1.10205,
+        "saturation": 1.04156,
+        "hue_shift": -5.98062,
+        "grime_strength": 0.23817,
+        "scratch_strength": 0.23371,
+        "edge_darkening": 0.2446,
+        "noise_strength": 0.04942,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 1
+      },
+      "hash": "afe0504280bf"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/techbase/door_01_techbase_000.png",
+      "source_path": "assets/textures/base/doors/door_01.png",
+      "source_name": "door_01",
+      "category": "doors",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "edge_darkened",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "edge_darkened",
+        "brightness": 1.02378,
+        "contrast": 0.97319,
+        "saturation": 1.07137,
+        "hue_shift": 2.46454,
+        "grime_strength": 0.09778,
+        "scratch_strength": 0.16971,
+        "edge_darkening": 0.11448,
+        "noise_strength": 0.02828,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "1b52ae3a9e01"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/industrial/door_01_industrial_001.png",
+      "source_path": "assets/textures/base/doors/door_01.png",
+      "source_name": "door_01",
+      "category": "doors",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.9854,
+        "contrast": 1.07185,
+        "saturation": 1.0263,
+        "hue_shift": 7.96395,
+        "grime_strength": 0.20411,
+        "scratch_strength": 0.17835,
+        "edge_darkening": 0.15083,
+        "noise_strength": 0.05663,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "e0cc63828a70"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/hell/door_01_hell_002.png",
+      "source_path": "assets/textures/base/doors/door_01.png",
+      "source_name": "door_01",
+      "category": "doors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "grime",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "grime",
+        "brightness": 0.90082,
+        "contrast": 1.10053,
+        "saturation": 1.09592,
+        "hue_shift": 3.13992,
+        "grime_strength": 0.20438,
+        "scratch_strength": 0.22002,
+        "edge_darkening": 0.17814,
+        "noise_strength": 0.07456,
+        "enable_grime": true,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "14fce60acbf3"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/hell/door_01_hell_003.png",
+      "source_path": "assets/textures/base/doors/door_01.png",
+      "source_name": "door_01",
+      "category": "doors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.90858,
+        "contrast": 1.12024,
+        "saturation": 1.04292,
+        "hue_shift": 10.05677,
+        "grime_strength": 0.30167,
+        "scratch_strength": 0.20014,
+        "edge_darkening": 0.24342,
+        "noise_strength": 0.0562,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 2
+      },
+      "hash": "956a3ce9101d"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/lab/door_01_lab_004.png",
+      "source_path": "assets/textures/base/doors/door_01.png",
+      "source_name": "door_01",
+      "category": "doors",
+      "theme_tags": [
+        "lab"
+      ],
+      "variant_type": "base_shift",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 1.10972,
+        "contrast": 1.02307,
+        "saturation": 1.0413,
+        "hue_shift": 2.39417,
+        "grime_strength": 0.05569,
+        "scratch_strength": 0.08284,
+        "edge_darkening": 0.05283,
+        "noise_strength": 0.04495,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": true,
+        "variant_number": 0
+      },
+      "hash": "4ce4b2509e9d"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/techbase/door_02_techbase_000.png",
+      "source_path": "assets/textures/base/doors/door_02.png",
+      "source_name": "door_02",
+      "category": "doors",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "grime",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "grime",
+        "brightness": 0.99672,
+        "contrast": 0.96478,
+        "saturation": 0.9456,
+        "hue_shift": 3.67539,
+        "grime_strength": 0.0654,
+        "scratch_strength": 0.09187,
+        "edge_darkening": 0.13589,
+        "noise_strength": 0.05821,
+        "enable_grime": true,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "f3495e01bf6a"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/techbase/door_02_techbase_001.png",
+      "source_path": "assets/textures/base/doors/door_02.png",
+      "source_name": "door_02",
+      "category": "doors",
+      "theme_tags": [
+        "techbase"
+      ],
+      "variant_type": "emissive",
+      "emissive": true,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 1.07639,
+        "contrast": 1.08709,
+        "saturation": 1.0069,
+        "hue_shift": 0.30067,
+        "grime_strength": 0.0696,
+        "scratch_strength": 0.14161,
+        "edge_darkening": 0.12089,
+        "noise_strength": 0.05122,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": true,
+        "variant_number": 1
+      },
+      "hash": "8220475a3e91"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/industrial/door_02_industrial_002.png",
+      "source_path": "assets/textures/base/doors/door_02.png",
+      "source_name": "door_02",
+      "category": "doors",
+      "theme_tags": [
+        "industrial"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.98557,
+        "contrast": 1.09538,
+        "saturation": 0.97282,
+        "hue_shift": 2.159,
+        "grime_strength": 0.30949,
+        "scratch_strength": 0.1757,
+        "edge_darkening": 0.18491,
+        "noise_strength": 0.05141,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "1fa84a85e8fb"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/hell/door_02_hell_003.png",
+      "source_path": "assets/textures/base/doors/door_02.png",
+      "source_name": "door_02",
+      "category": "doors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "cracks",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "cracks",
+        "brightness": 0.97695,
+        "contrast": 1.06187,
+        "saturation": 1.01154,
+        "hue_shift": -0.41973,
+        "grime_strength": 0.21075,
+        "scratch_strength": 0.14274,
+        "edge_darkening": 0.22871,
+        "noise_strength": 0.03069,
+        "enable_grime": false,
+        "enable_cracks": true,
+        "enable_noise": false,
+        "enable_edge": true,
+        "emissive": false,
+        "variant_number": 0
+      },
+      "hash": "679351049c0d"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/hell/door_02_hell_004.png",
+      "source_path": "assets/textures/base/doors/door_02.png",
+      "source_name": "door_02",
+      "category": "doors",
+      "theme_tags": [
+        "hell"
+      ],
+      "variant_type": "base_shift",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "base_shift",
+        "brightness": 0.97738,
+        "contrast": 1.11045,
+        "saturation": 1.09232,
+        "hue_shift": -7.438,
+        "grime_strength": 0.29933,
+        "scratch_strength": 0.14589,
+        "edge_darkening": 0.2512,
+        "noise_strength": 0.059,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": true,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 2
+      },
+      "hash": "808d87fc8751"
+    },
+    {
+      "generated_path": "assets/textures/generated/doors/sewer/door_02_sewer_005.png",
+      "source_path": "assets/textures/base/doors/door_02.png",
+      "source_name": "door_02",
+      "category": "doors",
+      "theme_tags": [
+        "sewer"
+      ],
+      "variant_type": "emissive",
+      "emissive": false,
+      "recipe": {
+        "variant_type": "emissive",
+        "brightness": 0.89236,
+        "contrast": 1.04438,
+        "saturation": 1.06736,
+        "hue_shift": 7.42757,
+        "grime_strength": 0.30736,
+        "scratch_strength": 0.08338,
+        "edge_darkening": 0.12899,
+        "noise_strength": 0.0734,
+        "enable_grime": false,
+        "enable_cracks": false,
+        "enable_noise": false,
+        "enable_edge": false,
+        "emissive": false,
+        "variant_number": 2
+      },
+      "hash": "6606cb2f1a3b"
+    }
+  ]
+}

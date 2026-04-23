@@ -1,0 +1,42 @@
+Create a classic Doom-style HUD mugshot portrait based on the woman from the reference selfie.
+
+Goal:
+A female protagonist face for a retro 90s FPS HUD, inspired by Doom mugshots, but original and not copied from any existing character.
+
+Visual traits from reference:
+- young woman
+- long straight brown hair
+- fair skin
+- oval face
+- calm, confident expression
+- slightly serious / focused look
+- dark outerwear and muted scarf tones can influence the shoulder area
+
+Style:
+- chunky 90s pixel art
+- dark retro shooter aesthetic
+- gritty but clean
+- readable face silhouette at small size
+- strong shadow planes
+- muted skin tones
+- subtle cool shadows
+- no anime, no cartoon exaggeration, no glossy realism
+
+Frame request:
+Create a small HUD portrait set with these expressions:
+1. neutral idle
+2. blink
+3. light pain
+4. heavy pain
+5. critical low health
+6. dead
+
+Technical target:
+- transparent background
+- each portrait centered
+- suitable for export as separate PNGs
+- intended final display size around 96x96 or 128x128
+- keep details bold and readable
+
+Mood:
+first female Doom-like protagonist in a grim industrial sci-fi shooter.
